@@ -4,7 +4,7 @@ groq==1.7.0
 reportlab==4.2.5
 numpy==1.26.4
 scipy==1.13.1
-pydantic==2.14.3
+pydantic==2.14.4
 python-dotenv==1.2.4
 httpx==0.27.2
 usd-core  # opcional: sólo para POST /export-usdz (realidad aumentada iOS)
